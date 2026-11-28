@@ -32,7 +32,7 @@ const ReadMoreArea: React.FC<ReadMoreAreaProps> = ({
 
   const textExpander = expanded ? children : text.substring(0, lettersLimit) + '...'
   return (
-    <div className={className} style={{ display: 'black', ...style }}>
+    <div className={className} style={{ display: 'block', ...style }}>
       <ReadMoreContent textClassName={textClassName} textStyle={textStyle}>
         {textExpander}
       </ReadMoreContent>
