@@ -29,14 +29,15 @@ const ReadMoreArea: React.FC<ReadMoreAreaProps> = ({
   const onShowLess = React.useCallback(() => setExpanded(false), [])
 
   const text = new String(children)
+  const isTruncated = text.length > lettersLimit
 
-  const textExpander = expanded ? children : text.substring(0, lettersLimit) + '...'
+  const textExpander = expanded || !isTruncated ? children : text.substring(0, lettersLimit) + '...'
   return (
     <div className={className} style={{ display: 'block', ...style }}>
       <ReadMoreContent textClassName={textClassName} textStyle={textStyle}>
         {textExpander}
       </ReadMoreContent>
-      {text.length > lettersLimit && (
+      {isTruncated && (
         <button
           className={buttonClassName}
           style={{
