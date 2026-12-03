@@ -28,8 +28,10 @@ const ReadMoreArea: React.FC<ReadMoreAreaProps> = ({
   const onShowMore = React.useCallback(() => setExpanded(true), [])
   const onShowLess = React.useCallback(() => setExpanded(false), [])
 
-  const text = new String(children)
-  const isTruncated = text.length > lettersLimit
+  const nodes = React.Children.toArray(children)
+  const isText = nodes.every((node) => typeof node === 'string' || typeof node === 'number')
+  const text = isText ? nodes.join('') : ''
+  const isTruncated = isText && text.length > lettersLimit
 
   const textExpander = expanded || !isTruncated ? children : text.substring(0, lettersLimit) + '...'
   return (

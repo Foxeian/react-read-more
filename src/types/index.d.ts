@@ -1,11 +1,11 @@
 export type ReadMoreContentProps = {
-  children?: string
+  children?: React.ReactNode
   textClassName?: string
   textStyle?: React.CSSProperties
 }
 
 export type ReadMoreAreaProps = {
-  children?: string
+  children?: React.ReactNode
   className?: string
   style?: React.CSSProperties
   expandLabel?: string
