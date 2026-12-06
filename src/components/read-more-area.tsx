@@ -30,10 +30,10 @@ const ReadMoreArea: React.FC<ReadMoreAreaProps> = ({
 
   const nodes = React.Children.toArray(children)
   const isText = nodes.every((node) => typeof node === 'string' || typeof node === 'number')
-  const text = isText ? nodes.join('') : ''
-  const isTruncated = isText && text.length > lettersLimit
+  const chars = isText ? Array.from(nodes.join('')) : []
+  const isTruncated = chars.length > lettersLimit
 
-  const textExpander = expanded || !isTruncated ? children : text.substring(0, lettersLimit) + '...'
+  const textExpander = expanded || !isTruncated ? children : chars.slice(0, lettersLimit).join('') + '...'
   return (
     <div className={className} style={{ display: 'block', ...style }}>
       <ReadMoreContent textClassName={textClassName} textStyle={textStyle}>
