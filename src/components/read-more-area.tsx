@@ -41,6 +41,7 @@ const ReadMoreArea: React.FC<ReadMoreAreaProps> = ({
       </ReadMoreContent>
       {isTruncated && (
         <button
+          type="button"
           className={buttonClassName}
           style={{
             display: 'inline',
