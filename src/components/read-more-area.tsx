@@ -50,8 +50,7 @@ const ReadMoreArea: React.FC<ReadMoreAreaProps> = ({
             border: 'unset',
             textDecoration: 'underline',
             cursor: 'pointer',
-            paddingLeft: '8px',
-            paddingRight: '8px',
+            paddingInline: '8px',
             ...buttonStyle,
           }}
           onClick={expanded ? onShowLess : onShowMore}
