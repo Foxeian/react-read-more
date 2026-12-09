@@ -102,7 +102,7 @@ export default function App() {
 | --------------- | :------------------------- | :------------- | :------------ |
 | className       | classes styles of main div | string         | null          |
 | style           | inline styles of main div  | CSS Properties | null          |
-| expandLabel     | Expand Label               | number         | `Read more`   |
+| expandLabel     | Expand Label               | string         | `Read more`   |
 | collapseLabel   | Collapse Label             | string         | `Read less`   |
 | textClassName   | classes styles of text     | string         | null          |
 | textStyle       | inline styles of text      | CSS Properties | null          |
