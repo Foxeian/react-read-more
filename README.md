@@ -60,7 +60,6 @@ export default function App() {
     </ReadMoreArea>
   );
 }
-);
 ```
 
 ## Example of 'ReadMoreArea' customize
@@ -93,7 +92,6 @@ export default function App() {
     </ReadMoreArea>
   );
 }
-);
 ```
 
 ### Parameters
